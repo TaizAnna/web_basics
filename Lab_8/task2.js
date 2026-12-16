@@ -7,11 +7,11 @@ function bar() {
 } 
 bar()*/
 
-var a = 1; 
+/*var a = 1; 
 function b() { 
     a = 10; 
     return; 
 }
 b(); 
 console.log(a);
-
+*/

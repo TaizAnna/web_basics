@@ -1,6 +1,6 @@
 // --- ЧАСТИНА 1: Перемикач темної/світлої теми ---
 let styleMode = localStorage.getItem('styleMode');
-const styleTogger = document.querySelector('.button');
+const styleToggle = document.querySelector('.button');
 
 const enableDarkStyle = () => {
     document.body.classList.add('dark-theme');
@@ -9,7 +9,7 @@ const enableDarkStyle = () => {
 }
 const disableDarkStyle = () => {
     document.body.classList.remove('dark-theme');
-    localStorage.setItem('styleMode', null);
+    localStorage.removeItem('styleMode');
     styleMode = null;
 }
 
@@ -17,7 +17,7 @@ if (styleMode === 'dark') {
     enableDarkStyle();
 }
 
-styleTogger.addEventListener('click', () => {
+styleToggle.addEventListener('click', () => {
   if (styleMode !== 'dark') {
     enableDarkStyle();
   } else {
