@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Країни та континенти</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+    <a href="index.html">Головна</a> |
+    <a href="countries.html">Країни та Континенти</a> |
+    <a href="routes.html">Маршрути</a> |
+    <a href="contacts.html">Контакти</a>
+    </nav>
+    <button id="themeBtn">Змінити тему</button>
+    <h1>Будь-яка країна саме для вас</h1>
+    <h2>Заповніть форму, щоб знайти ідеальну країну для вашого відпочинку!</h2>
+    <form id="quiz">
+        <p><strong>1. Який відпочинок вам ближчий?</strong></p>
+        <label><input type="radio" name="q1" value="Італія,Франція,Німеччина"> Старовинні міста</label><br>
+        <label><input type="radio" name="q1" value="Канада,Німеччина,США"> Гори, ліси та озера</label><br>
+        <label><input type="radio" name="q1" value="Бразилія,Індія"> Пляж, танці й свята</label><br>
+        <label><input type="radio" name="q1" value="Японія,Китай,США"> Хмарочоси та технології</label>
+
+        <p><strong>2. Яка погода вам до душі?</strong></p>
+        <label><input type="radio" name="q2" value="Бразилія,Індія"> Спека й сонце</label><br>
+        <label><input type="radio" name="q2" value="Італія,Франція,США"> М'яке тепло</label><br>
+        <label><input type="radio" name="q2" value="Канада,Німеччина,Японія"> Прохолода та сніг</label>
+
+        <p><strong>3. Що найперше скуштуєте в подорожі?</strong></p>
+        <label><input type="radio" name="q3" value="Італія,Франція"> Пасту, піцу чи круасани</label><br>
+        <label><input type="radio" name="q3" value="Японія,Китай"> Суші, рамен чи локшину</label><br>
+        <label><input type="radio" name="q3" value="Індія,Китай"> Гострі страви зі спеціями</label><br>
+        <label><input type="radio" name="q3" value="США,Бразилія,Канада,Німеччина"> Бургери чи м'ясо на грилі</label>
+
+        <p><strong>4. Який темп подорожі вам подобається?</strong></p>
+        <label><input type="radio" name="q4" value="Франція,Італія"> Спокійні прогулянки</label><br>
+        <label><input type="radio" name="q4" value="Канада,Бразилія"> Походи й пригоди</label><br>
+        <label><input type="radio" name="q4" value="США,Японія,Китай"> Якомога більше за день</label>
+
+        <p><strong>5. Що ви хочете привезти з поїздки?</strong></p>
+        <label><input type="radio" name="q5" value="Франція,Італія,Німеччина"> Фото архітектури та мистецтва</label><br>
+        <label><input type="radio" name="q5" value="Канада,Бразилія"> Враження від природи</label><br>
+        <label><input type="radio" name="q5" value="Індія,Китай,Японія"> Знайомство з культурою та храмами</label><br>
+        <label><input type="radio" name="q5" value="Бразилія,США"> Спогади про фестивалі</label><br><br>
+
+        <button>Надіслати</button>
+        <p id="result"></p>
+    </form>
+    <script src="app.js"></script>
+</body>
+</html>
